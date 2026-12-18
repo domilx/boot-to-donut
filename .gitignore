@@ -1,0 +1,9 @@
+/build/
+/compile_commands.json
+/.cache/
+/bx_enh_dbg.ini
+
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store

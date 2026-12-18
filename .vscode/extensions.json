@@ -1,0 +1,8 @@
+{
+  "recommendations": [
+    "ms-vscode.cpptools",
+    "Magicelk235.nasm-x64",
+    "EditorConfig.EditorConfig",
+    "llvm-vs-code-extensions.vscode-clangd"
+  ]
+}
